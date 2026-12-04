@@ -4,7 +4,6 @@ public class AboutMe {
     public static void main(String[] args) {
         String name = "Sven";
         int age = 20;
-        String currentCareerStage = "Internship (4th year IMS)";
 
         String[] currentMainLanguages = {"PHP", "JavaScript", "SQL"};
         String[] alsoWorkedWith = {"Java"};

@@ -1,1 +1,1 @@
-![githubProfile](./githubProfile.svg)
+![githubProfile](./githubProfile.svg?v=2)
